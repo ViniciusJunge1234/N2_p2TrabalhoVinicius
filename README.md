@@ -1,37 +1,33 @@
-# OngConecta — N2-P2 de Gerência de Configuração de Software
+# QR Fácil
 
-**Acadêmico:** Vinicius Mesquita Junge  
-**Disciplina:** Gerência, Configuração e Processos de Software  
-**Repositório:** https://github.com/ViniciusJunge1234/N2_p2TrabalhoVinicius
+Aplicativo Flutter simples que gera QR Codes a partir de textos ou links utilizando a biblioteca externa `qr_flutter`, disponível no pub.dev.
 
-Projeto acadêmico demonstrativo de uma página da **OngConecta**, acompanhado do plano de Gerência de Configuração de Software (GCS). O principal objetivo desta entrega é demonstrar o processo de controle de configuração no GitHub, não um sistema de produção finalizado.
+## Biblioteca utilizada
 
-## Documentação
+- `qr_flutter: ^4.1.0`
+- Página: https://pub.dev/packages/qr_flutter
 
-- [Plano de GCS](docs/Plano_GCS.md)
-- [Evidências exigidas](docs/evidencias/README.md)
+## Como executar
 
-## Estrutura
-
-- `src/`: interface demonstrativa da OngConecta (HTML, CSS e JavaScript).
-- `tests/`: testes simples para a aplicação.
-- `.github/workflows/`: workflow de testes e fluxo manual de implantação nos environments `staging` e `production`.
-- `docs/`: Plano de GCS e instruções das evidências.
-
-## Execução local
-
-Abra `src/index.html` no navegador. Para executar testes, instale Node.js 20+ e rode:
+1. Instale o Flutter SDK.
+2. Abra esta pasta no VS Code ou Android Studio.
+3. No terminal, execute:
 
 ```bash
-npm test
+flutter pub get
+flutter run -d chrome
 ```
 
-## Política proposta de GCS
+Também é possível executar em Android/iOS após adicionar/gerar as plataformas desejadas com o Flutter.
 
-1. Desenvolver em branches `feature/*` ou `fix/*`.
-2. Abrir Pull Request para a `main`.
-3. Exigir pelo menos uma revisão antes do merge, conforme regra de proteção configurada no GitHub.
-4. Usar `staging` para verificação e `production` com revisão obrigatória pelo usuário `ViniciusJunge1234`.
-5. Registrar capturas reais das configurações e da recusa de push direto em `docs/evidencias/`.
+## Funcionalidades
 
-**Atenção:** os arquivos deste repositório **não ativam sozinhos** a proteção da `main`, o convite do colega ou as regras dos environments. São configurações administrativas feitas em **Settings** no GitHub e exigem comprovação separada.
+- Entrada de texto ou link.
+- Validação de campo vazio.
+- Geração dinâmica de QR Code.
+- Exibição do conteúdo usado no QR Code.
+- Botão para limpar e voltar ao exemplo inicial.
+
+## Gestão de configuração
+
+Correção do projeto-base da N2 para o aplicativo original [QR Fácil](https://github.com/Vinicius-Mesquita/QrCode_Vinicius_Mesquita). A regra de tamanho mínimo e os testes são registrados na Issue #2. Consulte [Plano de GCS](docs/Plano_GCS.md). O CI executa `flutter test` e compila a versão web.

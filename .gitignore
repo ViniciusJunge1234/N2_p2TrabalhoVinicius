@@ -1,6 +1,6 @@
-node_modules/
-.DS_Store
-.env
-.env.*
-!.env.example
-coverage/
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
