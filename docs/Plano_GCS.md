@@ -1,20 +1,20 @@
-# Plano de Gerência de Configuração de Software — OngConecta
+# Plano de Gerência de Configuração de Software — QR Fácil
 
 **Acadêmico:** Vinicius Mesquita Junge  
 **Versão:** 1.0  
 **Disciplina:** Gerência, Configuração e Processos de Software  
-**Escopo:** Atividade individual N2-P2
+**Escopo:** Correção da base N2-P2 para QR Fácil
 
 ## 1. Objetivo
 
-Definir procedimentos para identificação, armazenamento, versionamento, alteração, revisão, rastreabilidade e auditoria dos itens de configuração do projeto demonstrativo OngConecta. O processo adota o Git para histórico de alterações e o GitHub para revisão, permissões e ambientes.
+Definir procedimentos para identificação, armazenamento, versionamento, alteração, revisão, rastreabilidade e auditoria dos itens de configuração do projeto demonstrativo QR Fácil. O processo adota o Git para histórico de alterações e o GitHub para revisão, permissões e ambientes.
 
 ## 2. Identificação dos itens de configuração
 
 | Item | Localização | Controle |
 | --- | --- | --- |
-| Código-fonte | `src/` | Commits, branches e Pull Requests |
-| Testes | `tests/` | Histórico Git e CI |
+| Código-fonte | `lib/`, `web/` | Commits, branches e Pull Requests |
+| Testes | `test/` | Histórico Git e CI |
 | Plano de GCS | `docs/Plano_GCS.md` | Versionamento e revisão |
 | Documentação | `README.md`, `docs/` | Histórico Git |
 | Workflows | `.github/workflows/` | Versionamento e revisão |
@@ -29,7 +29,7 @@ Definir procedimentos para identificação, armazenamento, versionamento, altera
 ## 4. Estratégia de branches
 
 - `main`: branch estável, protegida contra atualizações diretas.
-- `feature/<assunto>`: alterações planejadas e novas funcionalidades.
+- `feature/<numero-da-issue>-<assunto>`: alterações planejadas e novas funcionalidades.
 - `fix/<assunto>`: correções.
 
 Cada mudança deverá conter uma descrição clara, um commit rastreável e, para integração na `main`, um Pull Request revisado.
@@ -81,3 +81,7 @@ No GitHub, a regra **Required reviewers** de `production` deverá selecionar `Vi
 - [ ] Environment `production` criado com `ViniciusJunge1234` como revisor obrigatório.
 
 As caixas são um checklist de validação; a existência deste arquivo não comprova controles administrativos configurados no GitHub.
+
+## 10. Registro da correção
+
+A migração para Flutter foi proposta na Issue #2. O CI executa testes Flutter e build web. A configuração administrativa de ambientes, aprovações, baselines e releases requer comprovação própria; não foi presumida nesta revisão.
